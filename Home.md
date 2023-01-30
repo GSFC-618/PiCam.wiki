@@ -4,20 +4,20 @@ The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosyst
 # 2. Parts
 ###  Sensor Suite
 * Camera (Raspberry Pi Camera v2; Raspberry Pi Foundation): https://www.raspberrypi.com/products/camera-module-v2/
+* Camera cable (FFC Ribbon Cable; Generic)
 * GPS module (MINI GPS PA1010D STEMMA QT; Adafruit): https://www.digikey.com/en/products/detail/adafruit-industries-llc/4415/10709724
 * GPS cable (FLEXIBLE QWIIC CABLE - 500MM; Sparkfun): https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-17257/13629026
 ### Central Control
 * Supervisory controller (nrf52840; Nordic): https://www.digikey.com/en/products/detail/nordic-semiconductor-asa/NRF52840-DONGLE/9491124
 * Camera controller (Raspberry Pi Zero; Raspberry Pi Foundation): https://www.raspberrypi.com/products/raspberry-pi-zero/
 * Power Switch/Driver (TPS2080DR; Texas Instruments): https://www.digikey.com/en/products/detail/texas-instruments/TPS2080DR/1670863?s=N4IgTCBcDa4JwDYC0BmOKCsyCMSByAIiALoC%2BQA
-
 ### Power Supply
 Lithium Iron AA (Energizer): Part number: L91
-
 ### Others
 * Case (Flashlight; Fulton Industries): https://www.armynavysales.com/angle-head-flashlight-mx-991-u-me124-558.html
 * Memory card (32GB Micro SD Card; Samsung): part number: MB-ME32GA/AM
-
+* SOIC-8 to DIP Breakout (BOB-13655; Sparkfun): https://www.digikey.com/en/products/detail/sparkfun-electronics/BOB-13655/5528943?s=N4IgTCBcDaIIwFYBsAOAtHOYDMaByAIiALoC%2BQA
+* SWD Connector (10-pin 0.5mm; Samtec Inc.): https://www.digikey.com/en/products/detail/samtec-inc/SHF-105-01-F-D-SM/8410395
 # 3. PiCAM assembly
 
 
