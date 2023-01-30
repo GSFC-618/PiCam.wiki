@@ -12,9 +12,11 @@ The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosyst
 * Power Switch/Driver (TPS2080DR; Texas Instruments): https://www.digikey.com/en/products/detail/texas-instruments/TPS2080DR/1670863?s=N4IgTCBcDa4JwDYC0BmOKCsyCMSByAIiALoC%2BQA
 
 ### Power Supply
-
+Lithium Iron AA (Energizer): Part number: L91
 
 ### Others
+* Case (Flashlight; Fulton Industries): https://www.armynavysales.com/angle-head-flashlight-mx-991-u-me124-558.html
+* Memory card (32GB Micro SD Card; Samsung): part number: MB-ME32GA/AM
 
 # 3. PiCAM assembly
 
