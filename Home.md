@@ -1,7 +1,7 @@
 # 1. Background
 The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosystem Science & Technology](https://www.bnl.gov/envsci/testgroup/) group at Brookhaven National Laboratory. The PiCAM has the advantage of being compact, low power cost, and lightweight, partially suitable for Arctic environments. It can operate for at least a year (6 images per day) with three AA lithium batteries. The PiCAM can be deployed on small hosts (e.g., stakes), addressing the challenges of deploying heavy infrastructure commonly needed for commercial phenocams. 
 
-# 2. Parts for PiCAM
+# 2. Parts
 ###  Sensor Suite
 * Camera (Raspberry Pi Camera v2; Raspberry Pi Foundation): https://www.raspberrypi.com/products/camera-module-v2/
 * GPS module (MINI GPS PA1010D STEMMA QT; Adafruit): https://www.digikey.com/en/products/detail/adafruit-industries-llc/4415/10709724
