@@ -6,6 +6,9 @@ The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosyst
 * Camera (Raspberry Pi Camera v2; Raspberry Pi Foundation): https://www.raspberrypi.com/products/camera-module-v2/
 * GPS module (MINI GPS PA1010D STEMMA QT; Adafruit): https://www.digikey.com/en/products/detail/adafruit-industries-llc/4415/10709724
 * GPS cable (FLEXIBLE QWIIC CABLE - 500MM; Sparkfun): https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-17257/13629026
+### Central Control
+* Supervisory controller (nrf52840; Nordic): https://www.digikey.com/en/products/detail/nordic-semiconductor-asa/NRF52840-DONGLE/9491124
+* Camera controller (Raspberry Pi Zero; Raspberry Pi Foundation): https://www.raspberrypi.com/products/raspberry-pi-zero/
 
 # 3. PiCAM assembly
 
