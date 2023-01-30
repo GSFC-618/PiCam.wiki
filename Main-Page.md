@@ -3,8 +3,8 @@ The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosyst
 
 # 2. Parts needed for building a PiCAM
 ## Sensor Suite
-### Raspberry Pi Camera v2: https://www.raspberrypi.com/products/camera-module-v2/
-### GPS module(MINI GPS PA1010D STEMMA QT): https://www.digikey.com/en/products/detail/adafruit-industries-llc/4415/10709724
+* Raspberry Pi Camera v2: https://www.raspberrypi.com/products/camera-module-v2/
+* GPS module(MINI GPS PA1010D STEMMA QT): https://www.digikey.com/en/products/detail/adafruit-industries-llc/4415/10709724
 
 
 # 3. PiCAM assembly
