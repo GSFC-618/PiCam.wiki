@@ -5,6 +5,6 @@
 ![image](https://user-images.githubusercontent.com/41143480/215374446-b98eb772-d962-4aff-9ab5-72756f20a4ae.png)
 ### c. Attach MCP1700 (3.3V regulator). Leave Vout to attach I2C(GPS) power wire
 ![image](https://user-images.githubusercontent.com/41143480/215917059-cc545ed2-a128-4300-b2db-95e506383f29.png)
-### d. Attach the battery connector. If possible, pull the about 1/2 of bare wire through the board, which will be used to attach to the USB pad on the Nordic dongle  
+### d. Attach the battery connector. If possible, pull about 1/2 of the bare wire through the board, which will be used to attach to the USB pad on the Nordic dongle. The ground should go through from the chip side on pad 1 and the positive wire should be looped from the bottom through holes 2 and 3 and back down so that both wires extend out of the bottom of the board.   
 
 
