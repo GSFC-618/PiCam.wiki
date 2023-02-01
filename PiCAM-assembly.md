@@ -1,7 +1,10 @@
-## 1. Prepare power distribution board:
+# 1. Prepare power distribution board:
 ### a. Attach TPS2080 to the breakout board.
 ![image](https://user-images.githubusercontent.com/41143480/215374380-dd4b4b5d-4033-405c-baab-f1f52e144a2b.png)
 ### b. Cut trace to pad 8.
 ![image](https://user-images.githubusercontent.com/41143480/215374446-b98eb772-d962-4aff-9ab5-72756f20a4ae.png)
+### c. Attach MCP1700 (3.3V regulator). Leave Vout to attach I2C(GPS) power wire
+![image](https://user-images.githubusercontent.com/41143480/215917059-cc545ed2-a128-4300-b2db-95e506383f29.png)
+### d. Attach the battery connector. If possible, pull the about 1/2 of bare wire through the board, which will be used to attach to the USB pad on the Nordic dongle  
 
 
