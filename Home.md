@@ -29,3 +29,10 @@ Detailed instruction for PiCAM assembly can be found at:
 
 
 # 6. Citation
+
+# Support
+Point of Contact: 
+Shawn Serbin: sserbin@bnl.gov
+Andrew Mcmahon: amcmahon@bnl.gov
+Daryl Yang: dediyang@bnl.gov
+Jeremiah Anderson: jeanderson@bnl.gov
