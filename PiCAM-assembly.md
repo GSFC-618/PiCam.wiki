@@ -14,7 +14,8 @@
 # 3. Attach power board to the Nordic dongle
 #### a. Connect V+ and ground to the USB pads. Note that the positive pad has the square test point next to it. 
 ![image](https://user-images.githubusercontent.com/41143480/216492287-c6bc8149-14b7-47c3-b97e-9a92bbbdd213.png)
-
+#### b. Connect the control lines from the power board to the dongle: Pad 4 to pin 0.20 and Pad 5 to pin 0.17
+![image](https://user-images.githubusercontent.com/41143480/216492562-73f3cdf0-0ca3-462b-bcdb-eae76d5307d0.png)
 
 
 
