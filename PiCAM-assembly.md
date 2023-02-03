@@ -47,7 +47,10 @@
 ![image](https://user-images.githubusercontent.com/41143480/216496201-f74ad733-0ae6-4993-834e-49f27bf2720a.png)
 #### Option 1: If the camera housing has a large enough opening. it may be possible to slide the camera ribbon cable through while attached to the Pi. In this case, it's easy to feed the ribbon cable and I2C cable by tapping them together. Having the I2C cable attached also provides some tension to make positioning the ribbon cable easier. 
 ![image](https://user-images.githubusercontent.com/41143480/216496080-06be5b2a-ae04-42b4-bb1b-5a017ea9e967.png)
-
+#### Option 2: If the opening is too narrow to easily slide the cable though, the ribbon cable can be pushed through from the top, then attached to the Pi.
+![image](https://user-images.githubusercontent.com/41143480/216496537-beb82eb8-8055-4e71-b1fb-53643e749b95.png)
+### Note: This is the last opportunity to access the J-lin connector and upload firmware without disconnecting the ribbon and I2C cables!
+![image](https://user-images.githubusercontent.com/41143480/216496690-8926f71f-5753-45bf-8ca5-15da1907e7af.png)
 
 
 
