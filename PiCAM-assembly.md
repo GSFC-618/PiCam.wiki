@@ -29,6 +29,22 @@
 #### b. Gently, push the dongle down until the J-link connector can slide into the opening in the side of the case. It should pop in without much force; be careful not to crush the power board/regulator. Once the connection is in place, push down on the end of the dongle at the top of the case (where it is 'Nordict") to snap it into place. 
 #### c. Snap the Pi into the other half of the case. It needs to go in flat to avoid catching on the edges. If it is not sitting flush, try to realign it rather than using more force. 
 ![image](https://user-images.githubusercontent.com/41143480/216494848-c90a4a11-ccb3-4089-b665-cb0d11af5916.png)
+#### d. Finally, snap the two halves together, aligning the posts on the bottom.
+![image](https://user-images.githubusercontent.com/41143480/216495029-ef4c42f8-0357-40fd-a7cb-e4cdbb87f825.png)
+## 9. Attach the camera and GPS modules to the cam/GPS mount using M2 screws and washers on at the camera module. (The GPS module has pads very close to the screw holes, which could make washers risky depending on their diameter).
+![image](https://user-images.githubusercontent.com/41143480/216495220-705a95cb-4ea9-4274-9268-9cd62c9536b3.png)
+## 10. Prepare the flashlight housing.
+#### a. Unscrew the bottom and remove the base. Pull out the battery spring (needle nose pliers help) and spare bulb.
+![image](https://user-images.githubusercontent.com/41143480/216495367-3108d6fa-737a-4af8-b917-9a3dc416ee0e.png)
+#### b. Unscrew the top and remove the build, both o-rings, and the plastic window. 
+![image](https://user-images.githubusercontent.com/41143480/216495478-8447d52e-3900-4280-bb75-8864af428c47.png)
+#### c. Place the new window into the front section of the top and put the round o-ring on top of it. Then, screw the back half on so that it seals against the o-ring. 
+![image](https://user-images.githubusercontent.com/41143480/216495627-bef1386f-2ec4-48e2-8b37-565c70aedec3.png)
+
+
+
+
+
 
 
 
