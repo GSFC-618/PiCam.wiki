@@ -24,5 +24,14 @@
 ![image](https://user-images.githubusercontent.com/41143480/216493271-0b37ea46-80f3-48e2-aefe-ea30b54ca4a6.png)
 ## 7. Print the 'D-Cell' case and cam/GPS mount. (Pi-side of D-shell and partial cam/GPS mount shown)
 ![image](https://user-images.githubusercontent.com/41143480/216493536-4b4b26c5-1a8e-4b36-a59c-286c3c6880e9.png)
+## 8. Put the dongle and Pi into the D-cell case:
+#### a. Feed the battery connector through the bottom hole and tuck the nrf52840 dongle into the half D-ell. The power/regulator board should be on the bottom, tucked underneath the overhang, with the battery wire running just above the regulator through the thinner section of the bottom opening. Tuck the I2C cable behind the dongle as it is moved into space.
+#### b. Gently, push the dongle down until the J-link connector can slide into the opening in the side of the case. It should pop in without much force; be careful not to crush the power board/regulator. Once the connection is in place, push down on the end of the dongle at the top of the case (where it is 'Nordict") to snap it into place. 
+#### c. Snap the Pi into the other half of the case. It needs to go in flat to avoid catching on the edges. If it is not sitting flush, try to realign it rather than using more force. 
+![image](https://user-images.githubusercontent.com/41143480/216494848-c90a4a11-ccb3-4089-b665-cb0d11af5916.png)
+
+
+
+
 
 
