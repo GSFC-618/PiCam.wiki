@@ -57,7 +57,7 @@
 ![image](https://user-images.githubusercontent.com/41143480/216497026-d9659442-a942-48f6-87d2-c1e77cbb0d88.png)
 ## 14. Insert the camera/GPS assembly. Place a desiccant packet under the GPS module and slide the assembly into place. (The bottom is keyed to lock into the bottom of the body opening and keep the assembly straight). Then screw on the front. 
 ![image](https://user-images.githubusercontent.com/41143480/216497252-b94fa06c-db1d-49d2-9660-06445294fbf1.png)
-## 15. Finally, connect the battery pack and slide it into the camera body below the D-cell case. There should be space for the battery connector and any excess writing around the slide fo the battery pack. Avoid bunching up wiring above or below the pack as damaged insulation there could allow a short to one fo the battery terminals. 
+## 15. Finally, connect the battery pack and slide it into the camera body below the D-cell case. There should be space for the battery connector and any excess writing around the slide of the battery pack. Avoid bunching up wiring above or below the pack as damaged insulation there could allow a short to one of the battery terminals. 
 ![image](https://user-images.githubusercontent.com/41143480/216497567-90c49af9-1735-4e24-80eb-d434331b089f.png)
 
 
