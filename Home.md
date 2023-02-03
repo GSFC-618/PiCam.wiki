@@ -1,8 +1,8 @@
 **This Page is Under Development**
-# 1. Background
+## 1. Background
 The PiCAM is a custom-grade phenocam system designed by the [Terrestrial Ecosystem Science & Technology](https://www.bnl.gov/envsci/testgroup/) group at Brookhaven National Laboratory. The PiCAM has the advantage of being compact, low power cost, and lightweight, partially suitable for Arctic environments. It can operate for at least a year (6 images per day) with three AA lithium batteries. The PiCAM can be deployed on small hosts (e.g., stakes), addressing the challenges of deploying heavy infrastructure commonly needed for commercial phenocams. 
 
-# 2. Parts
+## 2. Parts
 ###  Sensor Suite
 * Camera (Raspberry Pi Camera v2; Raspberry Pi Foundation): https://www.raspberrypi.com/products/camera-module-v2/
 * Camera cable (FFC Ribbon Cable; Generic)
@@ -19,13 +19,13 @@ Lithium Iron AA (Energizer; Part number: L91): https://www.energizer.com/batteri
 * Memory card (32GB Micro SD Card; Samsung): part number: MB-ME32GA/AM
 * SOIC-8 to DIP Breakout (BOB-13655; Sparkfun): https://www.digikey.com/en/products/detail/sparkfun-electronics/BOB-13655/5528943?s=N4IgTCBcDaIIwFYBsAOAtHOYDMaByAIiALoC%2BQA
 * SWD Connector (10-pin 0.5mm; Samtec Inc.): https://www.digikey.com/en/products/detail/samtec-inc/SHF-105-01-F-D-SM/8410395
-# 3. PiCAM assembly
+## 3. PiCAM assembly
 Detailed instructions for PiCAM assembly can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-assembly
 
-# 4. Programming
+## 4. Programming
 Andrew: Please help with this part!!!
 
-# 5. Communication with external devices
+## 5. Communication with external devices
 ### Option 1: Cell Phone
 
 ### Option 2: Laptop
