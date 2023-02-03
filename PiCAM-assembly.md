@@ -16,6 +16,8 @@
 ![image](https://user-images.githubusercontent.com/41143480/216492287-c6bc8149-14b7-47c3-b97e-9a92bbbdd213.png)
 #### b. Connect the control lines from the power board to the dongle: Pad 4 to pin 0.20 and Pad 5 to pin 0.17
 ![image](https://user-images.githubusercontent.com/41143480/216492562-73f3cdf0-0ca3-462b-bcdb-eae76d5307d0.png)
+# 4. Connect serial lines for the Pi to the dongle on 0.13 (yellow) and 0.15 (blue) and I2C lines on 0.29 (blue) and 0.31 (yellow).
+![image](https://user-images.githubusercontent.com/41143480/216492868-f1b7e9df-fcef-4d9d-94ff-5ce7752977c9.png)
 
 
 
