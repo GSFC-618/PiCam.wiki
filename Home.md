@@ -20,13 +20,15 @@ Lithium Iron AA (Energizer; Part number: L91): https://www.energizer.com/batteri
 * SOIC-8 to DIP Breakout (BOB-13655; Sparkfun): https://www.digikey.com/en/products/detail/sparkfun-electronics/BOB-13655/5528943?s=N4IgTCBcDaIIwFYBsAOAtHOYDMaByAIiALoC%2BQA
 * SWD Connector (10-pin 0.5mm; Samtec Inc.): https://www.digikey.com/en/products/detail/samtec-inc/SHF-105-01-F-D-SM/8410395
 # 3. PiCAM assembly
-Detailed instruction for PiCAM assembly can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-assembly
+Detailed instructions for PiCAM assembly can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-assembly
 
 # 4. Programming
 
 
 # 5. Communication with external devices
+### Option 1: Cell Phone
 
+### Option 2: Laptop
 
 # 6. Citation
 
