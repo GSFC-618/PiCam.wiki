@@ -9,4 +9,13 @@
 ![image](https://user-images.githubusercontent.com/41143480/216405434-0e8c9ca7-9cc4-4e7b-bc4c-11ea7d02b05b.png)
 #### e. Connect the Pi and I2C power wires; The Pi positive connects to pad 6 and the I2C positive to pad 7, while both ground simply connects to the extended ground wire.   
 ![image](https://user-images.githubusercontent.com/41143480/216491977-3dc074b7-e2b5-46db-800b-c869ec7e41ce.png)
+# 2. Attach J-link header to the Nordic nrf52840 dongle
+![image](https://user-images.githubusercontent.com/41143480/216492056-7dd1d547-97bd-40fd-8e2c-dffedacd72ef.png)
+
+
+
+
+
+
+
 
