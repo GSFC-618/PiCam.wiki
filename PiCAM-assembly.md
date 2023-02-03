@@ -40,6 +40,13 @@
 ![image](https://user-images.githubusercontent.com/41143480/216495478-8447d52e-3900-4280-bb75-8864af428c47.png)
 #### c. Place the new window into the front section of the top and put the round o-ring on top of it. Then, screw the back half on so that it seals against the o-ring. 
 ![image](https://user-images.githubusercontent.com/41143480/216495627-bef1386f-2ec4-48e2-8b37-565c70aedec3.png)
+#### d. Put the squared o-ring around the screw base on the front of the camera body
+![image](https://user-images.githubusercontent.com/41143480/216495740-07b0346c-a1ec-4edd-9c9f-92a4a92ed1b8.png)
+#### e. Pull out the copper bulb contact
+## 11. Insert the ribbon and I2C cables:
+#### Option 1: If the camera housing has a large enough opening. it may be possible to slide the camera ribbon cable through while attached to the Pi. In this case, it's easy to feed the ribbon cable and I2C cable by tapping them together. Having the I2C cable attached also provides some tension to make positioning the ribbon cable easier. 
+![image](https://user-images.githubusercontent.com/41143480/216496080-06be5b2a-ae04-42b4-bb1b-5a017ea9e967.png)
+
 
 
 
