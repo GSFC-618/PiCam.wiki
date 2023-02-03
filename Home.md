@@ -22,7 +22,7 @@ Lithium Iron AA (Energizer; Part number: L91): https://www.energizer.com/batteri
 # 3. PiCAM assembly
 Detailed instruction for PiCAM assembly can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-assembly
 
-# 4. programming
+# 4. Programming
 
 
 # 5. Communication with external devices
