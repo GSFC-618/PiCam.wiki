@@ -43,16 +43,22 @@
 #### d. Put the squared o-ring around the screw base on the front of the camera body
 ![image](https://user-images.githubusercontent.com/41143480/216495740-07b0346c-a1ec-4edd-9c9f-92a4a92ed1b8.png)
 #### e. Pull out the copper bulb contact
-## 11. Insert the ribbon and I2C cables
 ![image](https://user-images.githubusercontent.com/41143480/216496201-f74ad733-0ae6-4993-834e-49f27bf2720a.png)
+## 11. Insert the ribbon and I2C cables
 #### Option 1: If the camera housing has a large enough opening. it may be possible to slide the camera ribbon cable through while attached to the Pi. In this case, it's easy to feed the ribbon cable and I2C cable by tapping them together. Having the I2C cable attached also provides some tension to make positioning the ribbon cable easier. 
 ![image](https://user-images.githubusercontent.com/41143480/216496080-06be5b2a-ae04-42b4-bb1b-5a017ea9e967.png)
 #### Option 2: If the opening is too narrow to easily slide the cable though, the ribbon cable can be pushed through from the top, then attached to the Pi.
 ![image](https://user-images.githubusercontent.com/41143480/216496537-beb82eb8-8055-4e71-b1fb-53643e749b95.png)
 ### Note: This is the last opportunity to access the J-lin connector and upload firmware without disconnecting the ribbon and I2C cables!
 ![image](https://user-images.githubusercontent.com/41143480/216496690-8926f71f-5753-45bf-8ca5-15da1907e7af.png)
-
-
+## 12. Slide the D-cell case into the camera body, Gently 'pull' (more so allow it to move freely) the two cables from the front of the camera to ensure that they do not get tangled/crumpled above the D-cell case.
+![image](https://user-images.githubusercontent.com/41143480/216496945-5911839e-3c21-4446-ade0-dc600aee41f9.png)
+## 13. Attach the I2C cable to the GPS module and the ribbon cable to the camera module.
+![image](https://user-images.githubusercontent.com/41143480/216497026-d9659442-a942-48f6-87d2-c1e77cbb0d88.png)
+## 14. Insert the camera/GPS assembly. Place a desiccant packet under the GPS module and slide the assembly into place. (The bottom is keyed to lock into the bottom of the body opening and keep the assembly straight). Then screw on the front. 
+![image](https://user-images.githubusercontent.com/41143480/216497252-b94fa06c-db1d-49d2-9660-06445294fbf1.png)
+## 15. Finally, connect the battery pack and slide it into the camera body below the D-cell case. There should be space for the battery connector and any excess writing around the slide fo the battery pack. Avoid bunching up wiring above or below the pack as damaged insulation there could allow a short to one fo the battery terminals. 
+![image](https://user-images.githubusercontent.com/41143480/216497567-90c49af9-1735-4e24-80eb-d434331b089f.png)
 
 
 
