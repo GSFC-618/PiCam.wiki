@@ -22,6 +22,7 @@
 ![image](https://user-images.githubusercontent.com/41143480/216492998-0f4270b7-2110-472f-a7c0-f8ab0b69bf34.png)
 # 6. Attach the connector to the battery holder. (Do NOT solder it with batteries in it)
 ![image](https://user-images.githubusercontent.com/41143480/216493271-0b37ea46-80f3-48e2-aefe-ea30b54ca4a6.png)
-
+# 7. Print the 'D-Cell' case and cam/GPS mount. (Pi-side of D-shell and partial cam/GPS mount shown)
+![image](https://user-images.githubusercontent.com/41143480/216493536-4b4b26c5-1a8e-4b36-a59c-286c3c6880e9.png)
 
 
