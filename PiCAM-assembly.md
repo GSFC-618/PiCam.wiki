@@ -20,7 +20,8 @@
 ![image](https://user-images.githubusercontent.com/41143480/216492868-f1b7e9df-fcef-4d9d-94ff-5ce7752977c9.png)
 # 5. Connect the Pi to the dongle
 ![image](https://user-images.githubusercontent.com/41143480/216492998-0f4270b7-2110-472f-a7c0-f8ab0b69bf34.png)
-
+# 6. Attach the connector to the battery holder. (Do NOT solder it with batteries in it)
+![image](https://user-images.githubusercontent.com/41143480/216493271-0b37ea46-80f3-48e2-aefe-ea30b54ca4a6.png)
 
 
 
