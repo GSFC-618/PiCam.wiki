@@ -1,4 +1,4 @@
-# 1. Prepare power distribution board:
+## 1. Prepare power distribution board:
 #### a. Attach TPS2080 to the breakout board.
 ![image](https://user-images.githubusercontent.com/41143480/215374380-dd4b4b5d-4033-405c-baab-f1f52e144a2b.png)
 #### b. Cut trace to pad 8.
@@ -9,20 +9,20 @@
 ![image](https://user-images.githubusercontent.com/41143480/216405434-0e8c9ca7-9cc4-4e7b-bc4c-11ea7d02b05b.png)
 #### e. Connect the Pi and I2C power wires; The Pi positive connects to pad 6 and the I2C positive to pad 7, while both ground simply connects to the extended ground wire.   
 ![image](https://user-images.githubusercontent.com/41143480/216491977-3dc074b7-e2b5-46db-800b-c869ec7e41ce.png)
-# 2. Attach J-link header to the Nordic nrf52840 dongle
+## 2. Attach J-link header to the Nordic nrf52840 dongle
 ![image](https://user-images.githubusercontent.com/41143480/216492056-7dd1d547-97bd-40fd-8e2c-dffedacd72ef.png)
-# 3. Attach power board to the Nordic dongle
+## 3. Attach power board to the Nordic dongle
 #### a. Connect V+ and ground to the USB pads. Note that the positive pad has the square test point next to it. 
 ![image](https://user-images.githubusercontent.com/41143480/216492287-c6bc8149-14b7-47c3-b97e-9a92bbbdd213.png)
 #### b. Connect the control lines from the power board to the dongle: Pad 4 to pin 0.20 and Pad 5 to pin 0.17
 ![image](https://user-images.githubusercontent.com/41143480/216492562-73f3cdf0-0ca3-462b-bcdb-eae76d5307d0.png)
-# 4. Connect serial lines for the Pi to the dongle on 0.13 (yellow) and 0.15 (blue) and I2C lines on 0.29 (blue) and 0.31 (yellow).
+## 4. Connect serial lines for the Pi to the dongle on 0.13 (yellow) and 0.15 (blue) and I2C lines on 0.29 (blue) and 0.31 (yellow).
 ![image](https://user-images.githubusercontent.com/41143480/216492868-f1b7e9df-fcef-4d9d-94ff-5ce7752977c9.png)
-# 5. Connect the Pi to the dongle
+## 5. Connect the Pi to the dongle
 ![image](https://user-images.githubusercontent.com/41143480/216492998-0f4270b7-2110-472f-a7c0-f8ab0b69bf34.png)
-# 6. Attach the connector to the battery holder. (Do NOT solder it with batteries in it)
+## 6. Attach the connector to the battery holder. (Do NOT solder it with batteries in it)
 ![image](https://user-images.githubusercontent.com/41143480/216493271-0b37ea46-80f3-48e2-aefe-ea30b54ca4a6.png)
-# 7. Print the 'D-Cell' case and cam/GPS mount. (Pi-side of D-shell and partial cam/GPS mount shown)
+## 7. Print the 'D-Cell' case and cam/GPS mount. (Pi-side of D-shell and partial cam/GPS mount shown)
 ![image](https://user-images.githubusercontent.com/41143480/216493536-4b4b26c5-1a8e-4b36-a59c-286c3c6880e9.png)
 
 
