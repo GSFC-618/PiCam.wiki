@@ -11,7 +11,9 @@
 ![image](https://user-images.githubusercontent.com/41143480/216491977-3dc074b7-e2b5-46db-800b-c869ec7e41ce.png)
 # 2. Attach J-link header to the Nordic nrf52840 dongle
 ![image](https://user-images.githubusercontent.com/41143480/216492056-7dd1d547-97bd-40fd-8e2c-dffedacd72ef.png)
-
+# 3. Attach power board to the Nordic dongle
+#### a. Connect V+ and ground to the USB pads. Note that the positive pad has the square test point next to it. 
+![image](https://user-images.githubusercontent.com/41143480/216492287-c6bc8149-14b7-47c3-b97e-9a92bbbdd213.png)
 
 
 
