@@ -17,22 +17,22 @@
 #### b. Connect the control lines from the power board to the dongle: Pad 4 to pin 0.20 and Pad 5 to pin 0.17
 ![image](https://user-images.githubusercontent.com/41143480/224772351-50f72c73-2973-439e-b396-66517f88816d.png)
 ## 4. Connect serial lines for the Pi to the dongle on 0.13 (yellow) and 0.15 (blue) and I2C lines on 0.29 (blue) and 0.31 (yellow).
-![image](https://user-images.githubusercontent.com/41143480/216492868-f1b7e9df-fcef-4d9d-94ff-5ce7752977c9.png)
+![image](https://user-images.githubusercontent.com/41143480/224772565-c2626480-ab5e-43ed-98cd-2124f6e78a71.png)
 ## 5. Connect the Pi to the dongle
-![image](https://user-images.githubusercontent.com/41143480/216492998-0f4270b7-2110-472f-a7c0-f8ab0b69bf34.png)
+![image](https://user-images.githubusercontent.com/41143480/224772603-adf7ef97-3fc9-4a9f-8747-c6b9ff3ca518.png)
 ## 6. Attach the connector to the battery holder. (Do NOT solder it with batteries in it)
-![image](https://user-images.githubusercontent.com/41143480/216493271-0b37ea46-80f3-48e2-aefe-ea30b54ca4a6.png)
+![image](https://user-images.githubusercontent.com/41143480/224772651-69de2458-30a2-4d90-a5a3-9969797b702b.png)
 ## 7. Print the 'D-Cell' case and cam/GPS mount. (Pi-side of D-shell and partial cam/GPS mount shown)
-![image](https://user-images.githubusercontent.com/41143480/216493536-4b4b26c5-1a8e-4b36-a59c-286c3c6880e9.png)
+![image](https://user-images.githubusercontent.com/41143480/224772775-b17fa26e-e3a3-4174-994f-e16006fd32e6.png)
 ## 8. Put the dongle and Pi into the D-cell case:
 #### a. Feed the battery connector through the bottom hole and tuck the nrf52840 dongle into the half D-ell. The power/regulator board should be on the bottom, tucked underneath the overhang, with the battery wire running just above the regulator through the thinner section of the bottom opening. Tuck the I2C cable behind the dongle as it is moved into space.
 #### b. Gently, push the dongle down until the J-link connector can slide into the opening in the side of the case. It should pop in without much force; be careful not to crush the power board/regulator. Once the connection is in place, push down on the end of the dongle at the top of the case (where it is 'Nordict") to snap it into place. 
 #### c. Snap the Pi into the other half of the case. It needs to go in flat to avoid catching on the edges. If it is not sitting flush, try to realign it rather than using more force. 
-![image](https://user-images.githubusercontent.com/41143480/216494848-c90a4a11-ccb3-4089-b665-cb0d11af5916.png)
+![image](https://user-images.githubusercontent.com/41143480/224772873-e53a0663-9414-4cb1-a0f7-ab73a7d6fb09.png)
 #### d. Finally, snap the two halves together, aligning the posts on the bottom.
-![image](https://user-images.githubusercontent.com/41143480/216495029-ef4c42f8-0357-40fd-a7cb-e4cdbb87f825.png)
+![image](https://user-images.githubusercontent.com/41143480/224772932-72651e06-fba1-4571-9437-a7a702ef67ff.png)
 ## 9. Attach the camera and GPS modules to the cam/GPS mount using M2 screws and washers on at the camera module. (The GPS module has pads very close to the screw holes, which could make washers risky depending on their diameter).
-![image](https://user-images.githubusercontent.com/41143480/216495220-705a95cb-4ea9-4274-9268-9cd62c9536b3.png)
+![image](https://user-images.githubusercontent.com/41143480/224773003-b20e6937-e2f5-4f5d-817d-1a277412b410.png)
 ## 10. Prepare the flashlight housing.
 #### a. Unscrew the bottom and remove the base. Pull out the battery spring (needle nose pliers help) and spare bulb.
 ![image](https://user-images.githubusercontent.com/41143480/216495367-3108d6fa-737a-4af8-b917-9a3dc416ee0e.png)
