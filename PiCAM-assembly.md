@@ -46,9 +46,9 @@
 ![image](https://user-images.githubusercontent.com/41143480/224773418-5bb30cd5-de3a-4123-87b7-274c404e7e5e.png)
 ## 11. Insert the ribbon and I2C cables
 #### Option 1: If the camera housing has a large enough opening. it may be possible to slide the camera ribbon cable through while attached to the Pi. In this case, it's easy to feed the ribbon cable and I2C cable by tapping them together. Having the I2C cable attached also provides some tension to make positioning the ribbon cable easier. 
-![image](https://user-images.githubusercontent.com/41143480/216496080-06be5b2a-ae04-42b4-bb1b-5a017ea9e967.png)
+![image](https://user-images.githubusercontent.com/41143480/224773709-31908b5c-58a0-404b-8c46-696a4e170424.png)
 #### Option 2: If the opening is too narrow to easily slide the cable though, the ribbon cable can be pushed through from the top, then attached to the Pi.
-![image](https://user-images.githubusercontent.com/41143480/216496537-beb82eb8-8055-4e71-b1fb-53643e749b95.png)
+![image](https://user-images.githubusercontent.com/41143480/224773747-9ee927da-f60b-4a83-b62e-e3119299b226.png)
 ### Note: This is the last opportunity to access the J-lin connector and upload firmware without disconnecting the ribbon and I2C cables!
 ![image](https://user-images.githubusercontent.com/41143480/216496690-8926f71f-5753-45bf-8ca5-15da1907e7af.png)
 ## 12. Slide the D-cell case into the camera body, Gently 'pull' (more so allow it to move freely) the two cables from the front of the camera to ensure that they do not get tangled/crumpled above the D-cell case.
