@@ -35,15 +35,15 @@
 ![image](https://user-images.githubusercontent.com/41143480/224773003-b20e6937-e2f5-4f5d-817d-1a277412b410.png)
 ## 10. Prepare the flashlight housing.
 #### a. Unscrew the bottom and remove the base. Pull out the battery spring (needle nose pliers help) and spare bulb.
-![image](https://user-images.githubusercontent.com/41143480/216495367-3108d6fa-737a-4af8-b917-9a3dc416ee0e.png)
+![image](https://user-images.githubusercontent.com/41143480/224773235-4b112f28-cb06-499b-883b-34298c8d4023.png)
 #### b. Unscrew the top and remove the build, both o-rings, and the plastic window. 
-![image](https://user-images.githubusercontent.com/41143480/216495478-8447d52e-3900-4280-bb75-8864af428c47.png)
+![image](https://user-images.githubusercontent.com/41143480/224773284-cbebecc2-29f1-4ef7-a83b-2f11707c3776.png)
 #### c. Place the new window into the front section of the top and put the round o-ring on top of it. Then, screw the back half on so that it seals against the o-ring. 
-![image](https://user-images.githubusercontent.com/41143480/216495627-bef1386f-2ec4-48e2-8b37-565c70aedec3.png)
+![image](https://user-images.githubusercontent.com/41143480/224773325-00e6478b-a694-4d32-9653-f5cbb45716cd.png)
 #### d. Put the squared o-ring around the screw base on the front of the camera body
-![image](https://user-images.githubusercontent.com/41143480/216495740-07b0346c-a1ec-4edd-9c9f-92a4a92ed1b8.png)
+![image](https://user-images.githubusercontent.com/41143480/224773359-9c0b7c99-89f2-4fd9-949a-6ae0bcd452a9.png)
 #### e. Pull out the copper bulb contact
-![image](https://user-images.githubusercontent.com/41143480/216496201-f74ad733-0ae6-4993-834e-49f27bf2720a.png)
+![image](https://user-images.githubusercontent.com/41143480/224773418-5bb30cd5-de3a-4123-87b7-274c404e7e5e.png)
 ## 11. Insert the ribbon and I2C cables
 #### Option 1: If the camera housing has a large enough opening. it may be possible to slide the camera ribbon cable through while attached to the Pi. In this case, it's easy to feed the ribbon cable and I2C cable by tapping them together. Having the I2C cable attached also provides some tension to make positioning the ribbon cable easier. 
 ![image](https://user-images.githubusercontent.com/41143480/216496080-06be5b2a-ae04-42b4-bb1b-5a017ea9e967.png)
