@@ -1,14 +1,14 @@
 ## 1. Prepare power distribution board:
 #### a. Attach TPS2080 to the breakout board.
-![image](https://user-images.githubusercontent.com/41143480/215374380-dd4b4b5d-4033-405c-baab-f1f52e144a2b.png)
+![image](https://user-images.githubusercontent.com/41143480/224771450-a9ea1367-b153-4df0-9d10-6824d1967fb0.png)
 #### b. Cut trace to pad 8.
-![image](https://user-images.githubusercontent.com/41143480/215374446-b98eb772-d962-4aff-9ab5-72756f20a4ae.png)
+![image](https://user-images.githubusercontent.com/41143480/224771515-e28ed46a-4ef7-459d-8ec3-6bf1f32cef85.png)
 #### c. Attach MCP1700 (3.3V regulator). Leave Vout to attach I2C(GPS) power wire
-![image](https://user-images.githubusercontent.com/41143480/215917059-cc545ed2-a128-4300-b2db-95e506383f29.png)
+![image](https://user-images.githubusercontent.com/41143480/224771561-52e8a383-eb11-4182-beea-004752d8855e.png)
 #### d. Attach the battery connector. If possible, pull about 1/2 of the bare wire through the board, which will be used to attach to the USB pad on the Nordic dongle. The ground should go through from the chip side on pad 1 and the positive wire should be looped from the bottom through holes 2 and 3 and back down so that both wires extend out of the bottom of the board.   
-![image](https://user-images.githubusercontent.com/41143480/216405434-0e8c9ca7-9cc4-4e7b-bc4c-11ea7d02b05b.png)
+![image](https://user-images.githubusercontent.com/41143480/224771892-6897a662-a0fb-4c3c-8671-d0460f95e14f.png)
 #### e. Connect the Pi and I2C power wires; The Pi positive connects to pad 6 and the I2C positive to pad 7, while both ground simply connects to the extended ground wire.   
-![image](https://user-images.githubusercontent.com/41143480/216491977-3dc074b7-e2b5-46db-800b-c869ec7e41ce.png)
+![image](https://user-images.githubusercontent.com/41143480/224772029-5fb7948e-7b85-4dcd-abf2-f76315c0c9a0.png)
 ## 2. Attach J-link header to the Nordic nrf52840 dongle
 ![image](https://user-images.githubusercontent.com/41143480/216492056-7dd1d547-97bd-40fd-8e2c-dffedacd72ef.png)
 ## 3. Attach power board to the Nordic dongle
