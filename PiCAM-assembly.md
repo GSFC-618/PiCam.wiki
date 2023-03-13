@@ -50,15 +50,14 @@
 #### Option 2: If the opening is too narrow to easily slide the cable though, the ribbon cable can be pushed through from the top, then attached to the Pi.
 ![image](https://user-images.githubusercontent.com/41143480/224773747-9ee927da-f60b-4a83-b62e-e3119299b226.png)
 ### Note: This is the last opportunity to access the J-lin connector and upload firmware without disconnecting the ribbon and I2C cables!
-![image](https://user-images.githubusercontent.com/41143480/216496690-8926f71f-5753-45bf-8ca5-15da1907e7af.png)
 ## 12. Slide the D-cell case into the camera body, Gently 'pull' (more so allow it to move freely) the two cables from the front of the camera to ensure that they do not get tangled/crumpled above the D-cell case.
-![image](https://user-images.githubusercontent.com/41143480/216496945-5911839e-3c21-4446-ade0-dc600aee41f9.png)
+![image](https://user-images.githubusercontent.com/41143480/224774038-ebfb2798-3249-4b7d-8ca3-bb8348d287a4.png)
 ## 13. Attach the I2C cable to the GPS module and the ribbon cable to the camera module.
-![image](https://user-images.githubusercontent.com/41143480/216497026-d9659442-a942-48f6-87d2-c1e77cbb0d88.png)
+![image](https://user-images.githubusercontent.com/41143480/224774076-335b1750-6153-4b53-8012-5c980b7e91c8.png)
 ## 14. Insert the camera/GPS assembly. Place a desiccant packet under the GPS module and slide the assembly into place. (The bottom is keyed to lock into the bottom of the body opening and keep the assembly straight). Then screw on the front. 
-![image](https://user-images.githubusercontent.com/41143480/216497252-b94fa06c-db1d-49d2-9660-06445294fbf1.png)
+![image](https://user-images.githubusercontent.com/41143480/224774115-b5b6b8d8-aae6-42dd-add2-21b607237bec.png)
 ## 15. Finally, connect the battery pack and slide it into the camera body below the D-cell case. There should be space for the battery connector and any excess writing around the slide of the battery pack. Avoid bunching up wiring above or below the pack as damaged insulation there could allow a short to one of the battery terminals. 
-![image](https://user-images.githubusercontent.com/41143480/216497567-90c49af9-1735-4e24-80eb-d434331b089f.png)
+![image](https://user-images.githubusercontent.com/41143480/224774139-c5662169-1d2e-4927-8822-caf519d0254f.png)
 
 
 
