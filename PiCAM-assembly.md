@@ -6,16 +6,16 @@
 #### c. Attach MCP1700 (3.3V regulator). Leave Vout to attach I2C(GPS) power wire
 ![image](https://user-images.githubusercontent.com/41143480/224771561-52e8a383-eb11-4182-beea-004752d8855e.png)
 #### d. Attach the battery connector. If possible, pull about 1/2 of the bare wire through the board, which will be used to attach to the USB pad on the Nordic dongle. The ground should go through from the chip side on pad 1 and the positive wire should be looped from the bottom through holes 2 and 3 and back down so that both wires extend out of the bottom of the board.   
-![image](https://user-images.githubusercontent.com/41143480/224771892-6897a662-a0fb-4c3c-8671-d0460f95e14f.png)
+![image](https://user-images.githubusercontent.com/41143480/224772161-1cf9875b-ad3d-4f15-a35b-692bd92e9c9d.png)
 #### e. Connect the Pi and I2C power wires; The Pi positive connects to pad 6 and the I2C positive to pad 7, while both ground simply connects to the extended ground wire.   
 ![image](https://user-images.githubusercontent.com/41143480/224772029-5fb7948e-7b85-4dcd-abf2-f76315c0c9a0.png)
 ## 2. Attach J-link header to the Nordic nrf52840 dongle
-![image](https://user-images.githubusercontent.com/41143480/216492056-7dd1d547-97bd-40fd-8e2c-dffedacd72ef.png)
+![image](https://user-images.githubusercontent.com/41143480/224772221-f71c0514-ff89-4bb1-9c01-c4fd83b1638b.png)
 ## 3. Attach power board to the Nordic dongle
 #### a. Connect V+ and ground to the USB pads. Note that the positive pad has the square test point next to it. 
-![image](https://user-images.githubusercontent.com/41143480/216492287-c6bc8149-14b7-47c3-b97e-9a92bbbdd213.png)
+![image](https://user-images.githubusercontent.com/41143480/224772300-fc60514a-66be-4876-b9cc-c39531f8a354.png)
 #### b. Connect the control lines from the power board to the dongle: Pad 4 to pin 0.20 and Pad 5 to pin 0.17
-![image](https://user-images.githubusercontent.com/41143480/216492562-73f3cdf0-0ca3-462b-bcdb-eae76d5307d0.png)
+![image](https://user-images.githubusercontent.com/41143480/224772351-50f72c73-2973-439e-b396-66517f88816d.png)
 ## 4. Connect serial lines for the Pi to the dongle on 0.13 (yellow) and 0.15 (blue) and I2C lines on 0.29 (blue) and 0.31 (yellow).
 ![image](https://user-images.githubusercontent.com/41143480/216492868-f1b7e9df-fcef-4d9d-94ff-5ce7752977c9.png)
 ## 5. Connect the Pi to the dongle
