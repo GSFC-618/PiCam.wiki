@@ -26,13 +26,13 @@ The Bluetooth function of a PiCAM stays on at all times and can provide informat
 #### * The Advertising String
 An advertising string is visible without connecting or any specific software. Any device (phone, computer, etc.) that can scan for Bluetooth Low Energy (BLE) devices should be able to “see” it. The format of the advertising string is shown below: 
 
-* Format: PiCam <ID> <Battery Level as %> <images captured in current run> <date> <time>
-* Example: PiCam001 95 0512 08/07 13:08
+* > Format: PiCam <ID> <Battery Level as %> <images captured in current run> <date> <time>
+* > Example: PiCam001 95 0512 08/07 13:08
  
 #### * Serial UART Connection
 This connection provides a terminal-like text interface. The Adafruit Bluefruit Connect app works great for this and is available for both [Android](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) and [iOS](https://apps.apple.com/us/app/adafruit-bluefruit-le-connect/id830125974).
  
-**Usage**: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
+Usage: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
 * 'c': Print cfg
 * 'g': Get GPS fix
 * 'i': Capture image now
