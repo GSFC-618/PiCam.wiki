@@ -1,4 +1,6 @@
-####  This page includes a complete guide on how to assemble, program, and operate a PiCAM. A pdf version of the guidance can also be found on the PiCAM GitHub main page (XXX). 
+####  This document provides step-by-step guidance on how to assemble, program, and operate a Power interval Camera [and sensor] Automation Module (PiCAM) designed by the Terrestrial Ecosystem Science & Technology (TEST) Group at Brookhaven National Laboratory. This guidance is provided in alignment with a Wikipedia version that can be found on PiCAM GitHub: https://github.com/TESTgroup-BNL/PiCam/wiki. For any questions you have regarding this guidance, please contact:
+
+Andrew McMahon ([amcmahon@bnl.gov](mailto:amcmahon@bnl.gov)), Daryl Yang ([dediyang@bnl.gov](mailto:dediyang@bnl.gov)), Jeremiah Anderson ([jeanderson@bnl.gov](mailto:jeanderson@bnl.gov)), Shawn Serbin ([sserbin@bnl.gov](mailto:sserbin@bnl.gov))
 
 ## A. How to assemble a PiCAM
 A complete guide on how to assemble a PiCAM can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/How-to-assemble-a-PiCAM
