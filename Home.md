@@ -20,6 +20,42 @@ Once operating, the PiCAM will capture images at the interval specified in the c
 
 Turning on/off: The camera starts when the batteries are connected and stops when they are disconnected; there is no other start/stop mechanism.  Disconnecting power while an image is being saved should be avoided as much as possible as this could cause SD card corruption.  (Users can look at the UART terminal or dashboard to check if an image is currently being captured). There is no other “safe power down” requirements.
 
+## D. Bluetooth Communication with External Devices
+
+The Bluetooth function of a PiCAM stays on at all times and can provide information in a variety of ways:
+* The Advertising String
+An advertising string is visible without connecting or any specific software. Any device (phone, computer, etc.) that can scan for Bluetooth Low Energy (BLE) devices should be able to “see” it. The format of the advertising string is shown below: 
+ 
+Format: PiCam <ID> <Battery Level as %> <images captured in current run> <date> <time>
+Example: PiCam001 95 0512 08/07 13:08
+ 
+* Serial UART Connection
+This connection provides a terminal-like text interface. The Adafruit Bluefruit Connect app works great for this and is available for both [Android](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) and [iOS](https://apps.apple.com/us/app/adafruit-bluefruit-le-connect/id830125974).
+ 
+Usage: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
+ 
+'c': Print cfg
+'g': Get GPS fix
+'i': Capture image now
+'r': Reload cfg
+'t [YYYY,MM,DD,hh,mm,ss]': Set time
+
+Sending a specified character listed above will trigger the command.  If users do not wish to print the menu, sending a double character of any command above will execute it without displaying the menu.  For example, to quickly trigger getting a GPS fix, sending ‘gg’ will immediately start that command.
+
+* Web Dashboard
+The web dashboard provides the most remote functionality including all the items from the UART menu as well as getting preview images and syncing time to the host.  It displays the UART data as a text feed and additionally parses it to better display the data.
+The dashboard utilizes Web Bluetooth, which is currently an experimental API but has reasonable support for Chrome (the progress of adoption can be checked [here](https://caniuse.com/web-bluetooth)).  Nevertheless, some bugs and changes should be expected as this continues to develop.  The current site being used for testing is hosted at https://web-picam.glitch.me/, but should be cached offline for use in the field.  Tip: Connecting can take 10-15 seconds; if the Bluetooth icon hasn’t appeared on the tab yet, clicking connect again sometimes does the trick.  Other times it causes a disconnect or a “double connection” where everything is printed twice (though commands still work fine). 
+Preview image: When triggered, this powers up the Pi, captures a low-resolution image, and transfers it to the nrf52840, which finally transfers it to the dashboard.  Transferring from the Pi to the nrf52840 can be very slow (it’s 230400 baud serial), so it may take 15-30 seconds even for a small image.  The Bluetooth transfer is generally much faster, taking only a few seconds.  Chrome can be picky about rendering the image once it’s received; if it isn’t displayed immediately, try opening/switching to a different tab and then back to force it to redraw.
+
+
+
+
+
+
+
+
+
+
 
 
 
