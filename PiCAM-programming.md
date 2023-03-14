@@ -9,5 +9,7 @@
 
 #### 4. Connect the PiCAM to your PC or Mac through USB port using [J-Link GTAG/SWD](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/) debugger. 
 
-#### 5. In nRF Connect, click 'SELECT DEVICE' and choose your PiCAM from the dropdown list. Once your PiCAM is connected, its memory layout will be shown in the right-hand panel. 
+#### 5. In nRF Connect, click 'SELECT DEVICE' and choose your PiCAM from the dropdown list. Once your PiCAM is connected, its memory layout will be shown in the left-hand panel. 
 ![image](https://user-images.githubusercontent.com/41143480/224862333-a62d59ac-b938-4dfc-8069-ce83a181708a.png)
+
+#### 6. In nRF, click on 'Add File' and locate your nRF firmware .hex file downloaded from PiCAM GitHub. Or you can directly drag and drop your .hex filt to the right-hand panel "File memory layout'
