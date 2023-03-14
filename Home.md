@@ -52,7 +52,10 @@ Preview image: When triggered, this powers up the Pi, captures a low-resolution 
 
 ### Important:  While connected to Bluetooth (UART or dashboard), the camera is consuming about 10 times as much power as in “normal” standby, so it is important to not stay connected indefinitely and to remember to disconnect!  (If a connection is dropped by a device moving out of range or interference, the camera will automatically drop the connection rather than being stuck in connected mode.)
 
-
+## Other Tips/Notes:
+* The SD card can be safely removed or inserted without powering down the camera provided it’s not actively trying to save an image.  This allows checking data without restarting a run, but should still be done with caution.
+* It is highly recommended to use tweezers to pull out the SD card.  
+The D-cell case containing the Pi and nrf52840 cannot slide out of the camera body with the camera and GPS modules connected.  Trying to pull it will likely pull the ribbon cable out of the Pi, requiring the camera and GPS modules to be disconnected and removed, the cable reattached to the Pi, and then fed back through the body.  (In other words, an annoying amount of work.)
 
 
 
