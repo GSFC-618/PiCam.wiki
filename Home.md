@@ -4,7 +4,7 @@
 A complete guide on how to assemble a PiCAM can be found at:https://github.com/TESTgroup-BNL/PiCam/wiki/How-to-assemble-a-PiCAM
 
 ### 2. How to program a PiCAM
-A complete guide on how to program a PiCAM can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-programming
+A complete guide on how to program a PiCAM can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/How-to-program-a-PiCAM
 
 ### 3. First Power Up and Operation Loop
 When first powered on, the PiCAM will first turn on the nRF supervisory microcontroller. The nRF will then attempt to:
