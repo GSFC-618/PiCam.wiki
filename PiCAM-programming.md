@@ -2,9 +2,12 @@
 
 #### 1. Download the nRF firmware hex file (SoftDevice_S140_6_1_1-App_2_1_1.hex) from [PiCAM GitHub](https://github.com/TESTgroup-BNL/PiCam/tree/main/ARM_Firmware). 
 
-#### 2. Download [nRF Connect for Desktop](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-desktop/download) and install it on a PC or Mac.
+#### 2. Download [nRF Connect for Desktop](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-desktop/download) and install it on a PC or Mac. Here, we suggest using nRF connect version 3.7.0.
 
 #### 3. Open nRF Connect and install Programmer. Once installed, open Programmer. 
 ![image](https://user-images.githubusercontent.com/41143480/224861834-4f6e722d-e521-4f5c-987b-1bb98a8e95ca.png)
 
 #### 4. Connect the PiCAM to your PC or Mac through USB port using [J-Link GTAG/SWD](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/) debugger. 
+
+#### 5. In nRF Connect, click 'SELECT DEVICE' and choose your PiCAM from the dropdown list. Once your PiCAM is connected, its memory layout will be shown in the right-hand panel. 
+![image](https://user-images.githubusercontent.com/41143480/224862333-a62d59ac-b938-4dfc-8069-ce83a181708a.png)
