@@ -34,11 +34,11 @@ This connection provides a terminal-like text interface. The Adafruit Bluefruit 
  
 #### Usage: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
  
-'c': Print cfg
-'g': Get GPS fix
-'i': Capture image now
-'r': Reload cfg
-'t [YYYY,MM,DD,hh,mm,ss]': Set time
+> 'c': Print cfg
+> 'g': Get GPS fix
+> 'i': Capture image now
+> 'r': Reload cfg
+> 't [YYYY,MM,DD,hh,mm,ss]': Set time
 
 Sending a specified character listed above will trigger the command.  If users do not wish to print the menu, sending a double character of any command above will execute it without displaying the menu.  For example, to quickly trigger getting a GPS fix, sending ‘gg’ will immediately start that command.
 
