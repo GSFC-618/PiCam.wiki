@@ -1,4 +1,4 @@
-First Power Up and Operation Loop
+### First Power Up and Operation Loop
 
 When first powered on, the PiCAM will first turn on the nRF supervisory microcontroller. The nRF will then attempt to:
 1. Power on the Pi Zero,
