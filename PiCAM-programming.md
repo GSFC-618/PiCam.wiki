@@ -19,8 +19,14 @@
 
 #### 8. Disconnect your PiCAM from nRF Connect.
 
-#### 9. Download PiCAM firmware folder from GitHub: https://github.com/TESTgroup-BNL/PiCam/tree/main/Pi_Firmware
+#### 9. Download the Pi Zero firmware folder from GitHub: https://github.com/TESTgroup-BNL/PiCam/tree/main/Pi_Firmware
 
+#### 10. Prepare an empty microSD card and format it
 
+#### 11. Copy and paste the Pi Zero firmware into a new folder on your microSD card and name it ''.
+
+#### 12. Open the 'cam_cfg.txt' file and modify image capture frequency, time zone (UTM), and other necessary parameters based on user need. 
+
+#### 13. Plug the SD card into Pi Zero.  
 
 
