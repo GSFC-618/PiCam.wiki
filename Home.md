@@ -7,5 +7,5 @@ A complete guide on how to assemble a PiCAM can be found at:https://github.com/T
 A complete guide on how to program a PiCAM can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/PiCAM-programming
 
 ### 3. Operate a PiCAM
-A complete guide on how to program a PiCAM can be found at
+A complete guide on how to program a PiCAM can be found at: https://github.com/TESTgroup-BNL/PiCam/wiki/How-to-operate-a-PiCAM
 
