@@ -32,7 +32,7 @@ An advertising string is visible without connecting or any specific software. An
 #### * Serial UART Connection
 This connection provides a terminal-like text interface. The Adafruit Bluefruit Connect app works great for this and is available for both [Android](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect) and [iOS](https://apps.apple.com/us/app/adafruit-bluefruit-le-connect/id830125974).
  
-#### Usage: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
+**Usage**: Once connected to a PiCAM, the app will receive periodic strings from the camera with basic status information. Sending any character will trigger the app to print out a menu with several options:
 * 'c': Print cfg
 * 'g': Get GPS fix
 * 'i': Capture image now
