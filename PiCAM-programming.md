@@ -7,3 +7,4 @@
 #### 3. Open nRF Connect and install Programmer. Once installed, open Programmer. 
 ![image](https://user-images.githubusercontent.com/41143480/224861834-4f6e722d-e521-4f5c-987b-1bb98a8e95ca.png)
 
+#### 4. Connect the PiCAM to your PC or Mac through USB port using [J-Link GTAG/SWD](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/) debugger. 
