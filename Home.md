@@ -26,7 +26,7 @@ The Bluetooth function of a PiCAM stays on at all times and can provide informat
 #### * The Advertising String
 An advertising string is visible without connecting or any specific software. Any device (phone, computer, etc.) that can scan for Bluetooth Low Energy (BLE) devices should be able to “see” it. The format of the advertising string is shown below: 
 
-* ![image](https://user-images.githubusercontent.com/41143480/224867599-3bbcab8b-8a38-42d8-9724-e1a6d846b475.png)
+![image](https://user-images.githubusercontent.com/41143480/224868116-d0c92e69-b124-400e-a617-1e54da52c5af.png)
 * > Example: PiCam001 95 0512 08/07 13:08
  
 #### * Serial UART Connection
